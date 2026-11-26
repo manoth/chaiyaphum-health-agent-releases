@@ -1,6 +1,6 @@
-# Chaiyaphum Health Agent Releases
+# CYP Health Agent Releases
 
-Public, binary-only distribution repository for Health Agent installers and
+Public, binary-only distribution repository for CYP Health Agent installers and
 automatic updates. The application source code remains in the private
 `chaiyaphum-health-agent` repository.
 

@@ -124,5 +124,5 @@ jobs:
           set -euo pipefail
           gh release create "$RELEASE_VERSION" source/release/* \
             --repo "$GITHUB_REPOSITORY" \
-            --title "Health Agent $RELEASE_VERSION" \
-            --notes "Signed Windows and Linux Health Agent binaries. Source code is maintained in a separate private repository."
+            --title "CYP Health Agent $RELEASE_VERSION" \
+            --notes "Signed Windows and Linux CYP Health Agent binaries. Source code is maintained in a separate private repository."
