@@ -6,7 +6,7 @@ automatic updates. The application source code remains in the private
 
 Each release contains:
 
-- Windows AMD64 executable and ZIP installer
+- Windows AMD64 Setup named `CYP-Health-Agent-Setup-vX-Y-Z.exe`, executable, and ZIP package
 - Linux AMD64 executable, DEB package, and tarball
 - SHA-256 checksums
 - an Ed25519-signed `release-manifest.json`
