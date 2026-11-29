@@ -99,7 +99,7 @@ jobs:
           mkdir -p "$rpm_root"/{BUILD,BUILDROOT,RPMS,SOURCES,SPECS,SRPMS}
           cp release/health-agent-linux-amd64 "$rpm_root/SOURCES/health-agent"
           cp linux-package/usr/local/bin/health-agent-updater "$rpm_root/SOURCES/health-agent-updater"
-          cp deploy/linux/health-agent.service deploy/linux/health-agent-update.service deploy/linux/health-agent-update.timer "$rpm_root/SOURCES/"
+          cp deploy/linux/health-agent.service deploy/linux/health-agent-update.service deploy/linux/health-agent-update.timer deploy/linux/health-agent-update.path deploy/linux/health-agent-update-now.path "$rpm_root/SOURCES/"
           cp config.example.json "$rpm_root/SOURCES/config.example.json"
           sed "s/__VERSION__/$version/g" deploy/linux/health-agent.spec > "$rpm_root/SPECS/health-agent.spec"
           rpmbuild --define "_topdir $rpm_root" -bb "$rpm_root/SPECS/health-agent.spec"
