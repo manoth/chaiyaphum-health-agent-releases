@@ -88,7 +88,7 @@ jobs:
             exit 1
           fi
           cp release/health-agent-linux-amd64 linux-package/usr/local/bin/health-agent
-          cp deploy/linux/*.service deploy/linux/*.timer linux-package/etc/systemd/system/
+          cp deploy/linux/*.service deploy/linux/*.timer deploy/linux/*.path linux-package/etc/systemd/system/
           cp config.example.json linux-package/usr/share/doc/health-agent/config.example.json
           cp deploy/linux/postinst linux-package/DEBIAN/postinst
           chmod 755 linux-package/DEBIAN/postinst
