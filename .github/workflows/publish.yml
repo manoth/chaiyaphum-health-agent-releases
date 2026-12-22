@@ -39,7 +39,7 @@ jobs:
           test -n "$tag"
           echo "tag=$tag" >> "$GITHUB_OUTPUT"
           # Pilot assets are copied byte-for-byte from the signed source release.
-          if [[ "$tag" == "v0.2.43" || "$tag" == "v0.2.44" || "$tag" == "v0.2.45" || "$tag" == "v0.2.46" || "$tag" == "v0.2.47" || "$tag" == "v0.2.48" || "$tag" == "v0.2.49" || "$tag" == "v0.2.50" || "$tag" == "v0.2.51" || "$tag" == "v0.2.52" || "$tag" == "v0.2.53" || "$tag" == "v0.2.54" || "$tag" == "v0.2.55" || "$tag" == "v0.2.56" || "$tag" == "v0.2.57" || "$tag" == "v0.2.58" || "$tag" == "v0.2.59" || "$tag" == "v0.2.60" || "$tag" == "v0.2.61" ]]; then
+          if [[ "$tag" == "v0.2.43" || "$tag" == "v0.2.44" || "$tag" == "v0.2.45" || "$tag" == "v0.2.46" || "$tag" == "v0.2.47" || "$tag" == "v0.2.48" || "$tag" == "v0.2.49" || "$tag" == "v0.2.50" || "$tag" == "v0.2.51" || "$tag" == "v0.2.52" || "$tag" == "v0.2.53" || "$tag" == "v0.2.54" || "$tag" == "v0.2.55" || "$tag" == "v0.2.56" || "$tag" == "v0.2.57" || "$tag" == "v0.2.58" || "$tag" == "v0.2.59" || "$tag" == "v0.2.60" || "$tag" == "v0.2.61" || "$tag" == "v0.2.62" ]]; then
             echo "exists=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
